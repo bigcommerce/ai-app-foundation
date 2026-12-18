@@ -1,4 +1,4 @@
-Jira: [JIRA_TOKEN](https://bigcommercecloud.atlassian.net/browse/JIRA_TOKEN)
+Linear: [CDATA-0000](https://linear.app/commerce/issue/CDATA-0000)
 
 ## What/Why?
 <!---
